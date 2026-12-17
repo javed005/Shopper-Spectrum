@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36481927/README.md)
-
 # Shopper Spectrum
 ## Customer segmentation and product recommendations
 
